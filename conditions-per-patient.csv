@@ -1,0 +1,4 @@
+measure,age_18-20,age_21-29,age_30-39,age_40-49,age_50-59,age_60+
+average_conditions_per_patient,2.1,1.95,2.21,2.38,2.41,2.48
+share_pct_listing_one_condition,34.1,35.9,32.6,30.5,30.3,27.2
+share_pct_listing_three_or_more,31.4,28,34.5,39.3,39.3,43.2

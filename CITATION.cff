@@ -1,0 +1,12 @@
+cff-version: 1.2.0
+message: "If you use this dataset, please cite it and link to the source page."
+type: dataset
+title: "Why Patients Seek Medical Cannabis, by Age"
+authors:
+  - name: "Dr. Weedy"
+    website: "https://dr-weedy.com/"
+version: "2026.12"
+date-released: "2026-12-24"
+license: CC-BY-4.0
+url: "https://dr-weedy.com/research/conditions-by-age/"
+doi: "10.5281/zenodo.25597493"
