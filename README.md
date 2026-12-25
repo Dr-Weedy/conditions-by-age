@@ -22,7 +22,7 @@ configs:
 
 Share of patients in each age group who selected a condition on the intake form before a telehealth evaluation for a medical cannabis card with Dr. Weedy. Aggregated shares only, self-reported, one provider.
 
-Edition 2026-12. Published by [Dr. Weedy](https://dr-weedy.com/). Charts, pairs of conditions and answers to common questions: https://dr-weedy.com/research/conditions-by-age/
+Edition 2026-12. Author: Andrew Damian. Published by [Dr. Weedy](https://dr-weedy.com/). Charts, pairs of conditions and answers to common questions: https://dr-weedy.com/research/conditions-by-age/
 
 ## Files
 
@@ -43,4 +43,4 @@ Edition 2026-12. Published by [Dr. Weedy](https://dr-weedy.com/). Charts, pairs 
 
 [CC BY 4.0](https://creativecommons.org/licenses/by/4.0/). Please credit the source with a link:
 
-> Dr. Weedy (2026). Why Patients Seek Medical Cannabis, by Age. Edition 2026-12. https://dr-weedy.com/research/conditions-by-age/ https://doi.org/10.5281/zenodo.25597493
+> Andrew Damian, Dr. Weedy (2026). Why Patients Seek Medical Cannabis, by Age. Edition 2026-12. https://dr-weedy.com/research/conditions-by-age/ https://doi.org/10.5281/zenodo.25597493
