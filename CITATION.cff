@@ -3,7 +3,10 @@ message: "If you use this dataset, please cite it and link to the source page."
 type: dataset
 title: "Why Patients Seek Medical Cannabis, by Age"
 authors:
-  - name: "Dr. Weedy"
+  - family-names: "Damian"
+    given-names: "Andrew"
+    affiliation: "Dr. Weedy"
+    orcid: "https://orcid.org/0009-0005-1265-951X"
     website: "https://dr-weedy.com/"
 version: "2026.12"
 date-released: "2026-12-24"
